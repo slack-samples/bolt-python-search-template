@@ -9,7 +9,7 @@ description = "Slack app using Bolt Python for search functionality"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-	"slack-bolt==1.31.0",
+	"slack-bolt==1.31.1",
 	"slack-cli-hooks<1",
 ]
 
